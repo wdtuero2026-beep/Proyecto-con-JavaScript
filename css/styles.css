@@ -1,0 +1,744 @@
+:root {
+    --verde-oscuro: #123c2a;
+    --verde: #176b45;
+    --verde-medio: #2e8b57;
+    --verde-claro: #90c9a3;
+    --verde-suave: #e8f5e9;
+
+    --blanco: #ffffff;
+    --gris-claro: #f4f7f4;
+    --texto: #26352d;
+
+    --sombra: 0 0.25rem 0.75rem rgba(0, 0, 0, 0.10);
+
+}
+/* TEMA OSCURO */
+
+body.tema-oscuro {
+
+    --verde-oscuro: #e2e8f0;
+    --verde: #38bdf8;
+    --verde-medio: #0ea5e9;
+    --verde-claro: #1e293b;
+    --verde-suave: #1e293b;
+
+    --gris-claro: #0b1220;
+    --texto: #e2e8f0;
+
+}
+/* ELEMENTOS DEL TEMA OSCURO */
+
+/* Menú */
+body.tema-oscuro .menu {
+    background-color: #1e293b;
+}
+
+body.tema-oscuro .menu a {
+    color: #f1f5f9;
+}
+
+/* Secciones principales */
+body.tema-oscuro .bienvenida,
+body.tema-oscuro .seccion {
+    background-color: #1e293b;
+}
+
+/* Tarjetas */
+body.tema-oscuro .tarjeta {
+    background-color: #334155;
+    color: #f1f5f9;
+}
+
+/* Sección de contacto */
+body.tema-oscuro .contacto {
+    background-color: #0f172a;
+}
+
+/* Formularios */
+body.tema-oscuro .formulario,
+body.tema-oscuro .informacion-contacto {
+    background-color: #1e293b;
+}
+
+body.tema-oscuro .campo input,
+body.tema-oscuro .campo select,
+body.tema-oscuro .campo textarea {
+    background-color: #334155;
+    color: #ffffff;
+    border-color: #64748b;
+}
+
+body.tema-oscuro .campo label {
+    color: #f1f5f9;
+}
+
+/* Información de contacto */
+body.tema-oscuro .categoria-vehiculos,
+body.tema-oscuro .datos-contacto > div {
+    background-color: #334155;
+    color: #f1f5f9;
+}
+
+/* Productos */
+body.tema-oscuro .producto {
+    background-color: #1e293b;
+}
+
+/* Pie de página */
+body.tema-oscuro footer {
+    background-color: #0f172a;
+}
+
+/* Botón de cambiar tema */
+.boton-tema {
+    background-color: #ffffff;
+    color: #123c2a;
+    border: 2px solid #176b45;
+    padding: 0.55rem 0.9rem;
+    border-radius: 0.5rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.boton-tema:hover {
+    background-color: #176b45;
+    color: #ffffff;
+}
+
+body.tema-oscuro .boton-tema {
+    background-color: #334155;
+    color: #ffffff;
+    border-color: #38bdf8;
+}
+
+body.tema-oscuro .boton-tema:hover {
+    background-color: #0ea5e9;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    font-size: 16px;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--gris-claro);
+    color: var(--texto);
+    line-height: 1.6;
+}
+
+.encabezado {
+    width: 96%;
+    max-width: 75rem;
+    min-height: 11rem;
+    margin: 0 auto;
+    padding: 1.5rem 2rem;
+    position: relative;
+    background-image:
+        linear-gradient(
+            rgba(18, 60, 42, 0.78),
+            rgba(18, 60, 42, 0.78)),
+        url("../img/fondo_header.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: grid;
+    grid-template-columns: auto 1fr;
+    grid-template-rows: auto auto;
+    column-gap: 1rem;
+    align-items: center;
+    border-radius: 0 0 1rem 1rem;
+    color: var(--blanco);
+    box-shadow: var(--sombra);
+}
+
+.titulo-logo {
+    grid-column: 1 / 2;
+    grid-row: 1 / 2;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+}
+
+.titulo-logo img {
+    width: 4.5rem;
+    height: 4.5rem;
+    object-fit: contain;
+}
+
+.titulo-logo h1 {
+    margin: 0;
+    font-size: 2.4rem;
+    letter-spacing: 0.1rem;
+}
+
+.encabezado p {
+    grid-column: 1 / 3;
+    grid-row: 2 / 3;
+    margin-top: 0.3rem;
+    font-size: 1.05rem;
+    max-width: 45rem;
+}
+
+.menu {
+    width: 96%;
+    max-width: 75rem;
+    margin: 0.8rem auto 0 auto;
+    padding: 0.7rem 1rem;
+    background-color: var(--verde-claro);
+    display: grid;
+    grid-template-columns: repeat(5, auto);
+    justify-content: end;
+    align-items: center;
+    gap: 0.4rem;
+    border-radius: 0.6rem;
+    box-shadow: var(--sombra);
+}
+
+.menu a {
+    color: var(--verde-oscuro);
+    text-decoration: none;
+    font-size: 1rem;
+    font-weight: bold;
+    padding: 0.5rem 0.7rem;
+    border-radius: 0.4rem;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    background-color: var(--verde);
+    color: var(--blanco);
+}
+
+main {
+    width: 92%;
+    max-width: 75rem;
+    margin: 0 auto;
+}
+
+.seccion,
+.bienvenida,
+.contacto {
+    margin: 2rem 0;
+    padding: 2.5rem;
+    background-color: var(--blanco);
+    border-radius: 1rem;
+    box-shadow: var(--sombra);
+}
+
+section h2 {
+    color: var(--verde-oscuro);
+    text-align: center;
+    font-size: 1.9rem;
+    margin-bottom: 1.2rem;
+}
+
+section h3 {
+    color: var(--verde);
+    margin-bottom: 0.8rem;
+}
+
+section p {
+    margin-bottom: 0.8rem;
+}
+
+.texto-centro {
+    max-width: 50rem;
+    margin: 0 auto 2rem auto;
+    text-align: center;
+    font-size: 1.05rem;
+}
+
+.bienvenida {
+    text-align: center;
+}
+
+.bienvenida > p {
+    max-width: 50rem;
+    margin: 0 auto 2rem auto;
+    font-size: 1.1rem;
+}
+
+.galeria-principal {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.2rem;
+    align-items: center;
+}
+
+.galeria-principal img {
+    width: 100%;
+    height: 14rem;
+    object-fit: cover;
+    border-radius: 0.8rem;
+    box-shadow: var(--sombra);
+    transition: 0.3s;
+}
+
+.galeria-principal img:hover {
+    transform: scale(1.03);
+}
+
+.contenedor-tarjetas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+.tarjeta {
+    background-color: var(--blanco);
+    padding: 1.5rem;
+    border-radius: 0.8rem;
+    box-shadow: var(--sombra);
+}
+
+.tarjeta img {
+    display: block;
+    width: 100%;
+    max-width: 22rem;
+    margin: 1.2rem auto 0 auto;
+    border-radius: 0.7rem;
+}
+
+.seccion-verde {
+    background-color: var(--verde-suave);
+}
+
+.producto {
+    margin-top: 2rem;
+    padding: 2rem;
+    background-color: var(--verde-suave);
+    border-left: 0.35rem solid var(--verde);
+    border-radius: 0.8rem;
+}
+
+.producto h3 {
+    font-size: 1.4rem;
+}
+
+.galeria-productos {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    margin: 1.5rem 0;
+}
+
+.galeria-productos img {
+    width: 100%;
+    height: 11rem;
+    object-fit: cover;
+    border-radius: 0.6rem;
+    background-color: var(--blanco);
+    padding: 0.3rem;
+    box-shadow: var(--sombra);
+    transition: 0.3s;
+}
+
+.galeria-productos img:hover {
+    transform: translateY(-0.3rem);
+}
+
+.categoria-vehiculos {
+    margin-top: 1.8rem;
+    padding: 1.3rem;
+    background-color: var(--blanco);
+    border-radius: 0.7rem;
+}
+
+.categoria-vehiculos h4 {
+    text-align: center;
+    color: var(--verde-oscuro);
+    font-size: 1.2rem;
+    margin-bottom: 1rem;
+}
+
+.contacto {
+    text-align: center;
+    background-color: var(--verde-oscuro);
+    color: var(--blanco);
+}
+
+.contacto h2 {
+    color: var(--blanco);
+}
+
+.contacto p {
+    font-size: 1.05rem;
+}
+
+.boton-contacto {
+    display: inline-block;
+    margin-top: 1rem;
+    padding: 0.75rem 1.5rem;
+    background-color: var(--verde-claro);
+    color: var(--verde-oscuro);
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 0.5rem;
+    transition: 0.3s;
+}
+
+.boton-contacto:hover {
+    background-color: var(--blanco);
+    transform: translateY(-0.15rem);
+}
+
+.seccion-contacto {
+    margin: 2rem 0;
+    padding: 2.5rem;
+    background-image:
+        linear-gradient(
+            rgba(18, 60, 42, 0.65),
+            rgba(18, 60, 42, 0.65) ),
+        url("../img/fondo_contacto.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-radius: 1rem;
+    box-shadow: var(--sombra);
+}
+
+.seccion-contacto h2 {
+    color: var(--blanco);
+}
+
+.texto-contacto {
+    max-width: 44rem;
+    margin: 0 auto 2rem auto;
+    text-align: center;
+    font-size: 1.05rem;
+    color: var(--blanco);
+}
+
+.formulario {
+    max-width: 47rem;
+    margin: 0 auto;
+    padding: 2rem;
+    background-color: var(--verde-suave);
+    border-radius: 0.8rem;
+    border-left: 0.35rem solid var(--verde);
+}
+
+.campo {
+    display: grid;
+    grid-template-columns: 1fr;
+    margin-bottom: 1.2rem;
+}
+
+.campo label {
+    color: var(--verde-oscuro);
+    font-weight: bold;
+    margin-bottom: 0.4rem;
+}
+
+.campo input,
+.campo select,
+.campo textarea {
+    width: 100%;
+    padding: 0.75rem;
+    border: 0.06rem solid #b8cfc0;
+    border-radius: 0.45rem;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.95rem;
+    background-color: var(--blanco);
+    color: var(--texto);
+    outline: none;
+    transition: 0.3s;
+}
+
+.campo input:focus,
+.campo select:focus,
+.campo textarea:focus {
+    border-color: var(--verde);
+    box-shadow: 0 0 0 0.2rem rgba(46, 139, 87, 0.15);
+}
+
+.campo textarea {
+    resize: vertical;
+    min-height: 8rem;
+}
+
+.botones-formulario {
+    display: grid;
+    grid-template-columns: repeat(2, auto);
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.botones-formulario button {
+    padding: 0.75rem 1.5rem;
+    border: none;
+    border-radius: 0.45rem;
+    font-size: 0.95rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.boton-enviar {
+    background-color: var(--verde);
+    color: var(--blanco);
+}
+
+.boton-enviar:hover {
+    background-color: var(--verde-oscuro);
+    transform: translateY(-0.15rem);
+}
+
+.boton-limpiar {
+    background-color: #d7e4da;
+    color: var(--verde-oscuro);
+}
+
+.boton-limpiar:hover {
+    background-color: var(--verde-claro);
+}
+
+.informacion-contacto {
+    margin: 2rem 0;
+    padding: 2.5rem;
+    background-color: var(--verde-suave);
+    border-radius: 1rem;
+}
+
+.datos-contacto {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+.datos-contacto > div {
+    padding: 1.5rem;
+    background-color: var(--blanco);
+    border-radius: 0.7rem;
+    text-align: center;
+    box-shadow: var(--sombra);
+}
+
+.datos-contacto h3 {
+    color: var(--verde);
+}
+
+.redes-sociales {
+    margin-top: 1rem;
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.redes-sociales img {
+    width: 2.4rem;
+    height: 2.4rem;
+    transition: 0.3s;
+}
+
+.redes-sociales img:hover {
+    transform: scale(1.15);
+}
+
+footer {
+    background-color: var(--verde-oscuro);
+    color: var(--blanco);
+    text-align: center;
+    padding: 2.2rem 1rem;
+    margin-top: 2rem;
+}
+
+footer h3 {
+    font-size: 1.5rem;
+    margin-bottom: 0.6rem;
+}
+
+footer p {
+    margin: 0.3rem 0;
+}
+
+
+
+
+
+@media (max-width: 1024px) {
+    .encabezado {
+        width: 94%;
+        min-height: 10rem;
+        padding: 1.2rem 1.5rem;
+    }
+
+    .titulo-logo h1 {
+        font-size: 2rem;
+    }
+
+    .titulo-logo img {
+        width: 4rem;
+        height: 4rem;
+    }
+
+    .encabezado p {
+        font-size: 0.95rem;
+    }
+
+    .menu {
+        width: 94%;
+        grid-template-columns: repeat(5, 1fr);
+        justify-content: stretch;
+    }
+
+    .menu a {
+        text-align: center;
+        font-size: 0.9rem;
+        margin: 0;
+    }
+
+    main {
+        width: 94%;
+    }
+
+    .galeria-principal {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .galeria-productos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .contenedor-tarjetas {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .datos-contacto {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+
+@media (max-width: 768px) {
+    html {
+        font-size: 15px;
+    }
+    .encabezado {
+        width: 100%;
+        min-height: auto;
+        padding: 1.2rem;
+        border-radius: 0;
+        display: grid;
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto;
+        text-align: center;
+    }
+
+    .titulo-logo {
+        grid-column: 1;
+        grid-row: 1;
+        justify-content: center;
+    }
+
+    .titulo-logo img {
+        width: 3.5rem;
+        height: 3.5rem;
+    }
+
+    .titulo-logo h1 {
+        font-size: 1.8rem;
+    }
+
+    .encabezado p {
+        grid-column: 1;
+        grid-row: 2;
+        margin-top: 0.7rem;
+        font-size: 0.9rem;
+    }
+
+    .menu {
+        width: 100%;
+        margin-top: 0.5rem;
+        padding: 0.6rem;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 0.3rem;
+        border-radius: 0.5rem;
+    }
+
+    .menu a {
+        font-size: 0.85rem;
+        padding: 0.5rem;
+        margin: 0;
+    }
+
+    main {
+        width: 94%;
+    }
+
+    .seccion,
+    .bienvenida,
+    .contacto,
+    .seccion-contacto {
+        padding: 1.5rem;
+        margin: 1.5rem 0;
+    }
+
+    section h2 {
+        font-size: 1.5rem;
+    }
+
+    .galeria-principal {
+        grid-template-columns: 1fr;
+    }
+
+    .galeria-principal img {
+        height: auto;
+        max-height: 16rem;
+    }
+
+    .contenedor-tarjetas {
+        grid-template-columns: 1fr;
+    }
+
+    .tarjeta {
+        min-width: 0;
+    }
+
+    .producto {
+        padding: 1.2rem;
+    }
+
+    .galeria-productos {
+        grid-template-columns: 1fr;
+    }
+
+    .galeria-productos img {
+        width: 100%;
+        height: auto;
+        max-height: 15rem;
+    }
+
+    .datos-contacto {
+        grid-template-columns: 1fr;
+    }
+
+    .formulario {
+        padding: 1.2rem;
+    }
+
+    .botones-formulario {
+        grid-template-columns: 1fr;
+    }
+
+    .botones-formulario button {
+        width: 100%;
+    }
+
+    footer {
+        padding: 1.8rem 1rem;
+    }
+}
+
+
+
