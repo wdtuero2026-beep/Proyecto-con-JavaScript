@@ -742,3 +742,91 @@ footer p {
 
 
 
+/* TABLA DE CONSULTAS CRUD */
+
+.seccion-registros {
+    margin: 2rem 0;
+    padding: 2rem;
+    background-color: var(--blanco);
+    border-radius: 1rem;
+    box-shadow: var(--sombra);
+}
+
+.texto-registros {
+    text-align: center;
+    margin-bottom: 1.5rem;
+}
+
+.tabla-contenedor {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.tabla-contactos {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--blanco);
+}
+
+.tabla-contactos th {
+    background-color: var(--verde);
+    color: var(--blanco);
+    padding: 0.8rem;
+}
+
+.tabla-contactos td {
+    padding: 0.8rem;
+    border: 1px solid #b8cfc0;
+    text-align: center;
+    color: var(--texto);
+}
+
+.tabla-contactos tr:nth-child(even) {
+    background-color: var(--verde-suave);
+}
+
+/* BOTONES DE ACCIONES */
+
+.boton-editar {
+    background-color: #e6a23c;
+    color: white;
+    padding: 0.5rem;
+    border: none;
+    border-radius: 0.4rem;
+    cursor: pointer;
+    margin: 0.2rem;
+}
+
+.boton-eliminar {
+    background-color: #dc3545;
+    color: white;
+    padding: 0.5rem;
+    border: none;
+    border-radius: 0.4rem;
+    cursor: pointer;
+    margin: 0.2rem;
+}
+
+.boton-editar:hover,
+.boton-eliminar:hover {
+    opacity: 0.8;
+}
+
+/* TABLA EN MODO OSCURO */
+
+body.tema-oscuro .seccion-registros {
+    background-color: #1e293b;
+}
+
+body.tema-oscuro .tabla-contactos {
+    background-color: #1e293b;
+}
+
+body.tema-oscuro .tabla-contactos td {
+    color: #ffffff;
+    border-color: #64748b;
+}
+
+body.tema-oscuro .tabla-contactos tr:nth-child(even) {
+    background-color: #334155;
+}

@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="es">
 
@@ -17,21 +18,30 @@
 
 </head>
 
-
 <body>
 
+    <!-- ENCABEZADO -->
+
     <header class="encabezado">
+
         <div class="titulo-logo">
+
             <img src="../img/logobat1.png"
                  alt="Logo de EnerVolt">
+
             <h1>EnerVolt</h1>
+
         </div>
+
         <p>
             Baterías recargables para herramientas eléctricas
             y vehículos eléctricos
         </p>
 
     </header>
+
+
+    <!-- MENÚ DE NAVEGACIÓN -->
 
     <nav class="menu">
 
@@ -45,14 +55,29 @@
 
         <a href="contactos.html">Contactos</a>
 
+        <!-- BOTÓN CAMBIAR TEMA -->
+
+        <button id="botonTema"
+                class="boton-tema"
+                type="button">
+
+            🌙 Modo oscuro
+
+        </button>
+
     </nav>
 
 
     <main>
 
+        <!-- FORMULARIO DE CONTACTO -->
+
         <section class="seccion-contacto">
+
             <h2>Contáctanos</h2>
+
             <p class="texto-contacto">
+
                 ¿Necesitas una batería para tu herramienta
                 o vehículo eléctrico?
 
@@ -61,9 +86,13 @@
 
             </p>
 
-            <form class="formulario">
+
+            <form class="formulario" id="formulario">
+
+                <!-- NOMBRE -->
 
                 <div class="campo">
+
                     <label for="nombre">
                         Nombre completo:
                     </label>
@@ -77,10 +106,15 @@
 
                 </div>
 
+
+                <!-- CORREO -->
+
                 <div class="campo">
+
                     <label for="correo">
                         Correo electrónico:
                     </label>
+
                     <input
                         type="email"
                         id="correo"
@@ -89,6 +123,9 @@
                         required>
 
                 </div>
+
+
+                <!-- TELÉFONO -->
 
                 <div class="campo">
 
@@ -104,6 +141,8 @@
 
                 </div>
 
+
+                <!-- PRODUCTO -->
 
                 <div class="campo">
 
@@ -141,6 +180,8 @@
                 </div>
 
 
+                <!-- MENSAJE -->
+
                 <div class="campo">
 
                     <label for="mensaje">
@@ -157,13 +198,16 @@
                 </div>
 
 
+                <!-- BOTONES DEL FORMULARIO -->
+
                 <div class="botones-formulario">
 
                     <button
                         type="submit"
-                        class="boton-enviar">
+                        class="boton-enviar"
+                        id="botonGuardar">
 
-                        Enviar consulta
+                        Registrar consulta
 
                     </button>
 
@@ -178,23 +222,83 @@
 
                 </div>
 
-
             </form>
 
+
+            <!-- TABLA CRUD -->
+
+            <section class="seccion-registros">
+
+                <h2>Consultas registradas</h2>
+
+                <p class="texto-registros">
+
+                    Aquí puedes visualizar, modificar y
+                    eliminar las consultas recibidas.
+
+                </p>
+
+
+                <div class="tabla-contenedor">
+
+                    <table class="tabla-contactos">
+
+                        <thead>
+
+                            <tr>
+
+                                <th>Nombre</th>
+
+                                <th>Correo</th>
+
+                                <th>Teléfono</th>
+
+                                <th>Producto</th>
+
+                                <th>Mensaje</th>
+
+                                <th>Acciones</th>
+
+                            </tr>
+
+                        </thead>
+
+
+                        <tbody id="tablaConsultas">
+
+                            <!-- Los contactos aparecerán aquí -->
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </section>
+
         </section>
+
+
+        <!-- INFORMACIÓN DE CONTACTO -->
 
         <section class="informacion-contacto">
 
             <h2>Información de contacto</h2>
 
+
             <div class="datos-contacto">
 
+
                 <div>
+
                     <h3>Ubicación</h3>
+
                     <p>
                         Santa Cruz - Bolivia
                     </p>
+
                 </div>
+
 
                 <div>
 
@@ -247,6 +351,8 @@
     </main>
 
 
+    <!-- PIE DE PÁGINA -->
+
     <footer>
 
         <h3>EnerVolt</h3>
@@ -266,6 +372,10 @@
 
     </footer>
 
+
+    <!-- CONEXIÓN CON JAVASCRIPT -->
+
+    <script src="../js/app.js"></script>
 
 </body>
 
